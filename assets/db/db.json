@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "e8a2",
+      "title": "Floral Engraved Pendant",
+      "price": 85,
+      "img": "https://static.wixstatic.com/media/88aac0_e281490049f64c8798e080b4d3f12344~mv2.jpg/v1/fill/w_750,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_e281490049f64c8798e080b4d3f12344~mv2.jpg"
+    },
+    {
+      "id": "d700",
+      "title": "Filigree Drop Earrings",
+      "price": 80,
+      "img": "https://static.wixstatic.com/media/88aac0_7aca892d209745308384fcbaee65a437~mv2.jpg/v1/fill/w_750,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_7aca892d209745308384fcbaee65a437~mv2.jpg"
+    },
+    {
+      "id": "2497",
+      "title": "Polished Stud Earrings",
+      "price": 50,
+      "img": "https://static.wixstatic.com/media/88aac0_c053e4081f7b46ec8f23ec4fa1aee5f2~mv2.jpg/v1/fill/w_750,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_c053e4081f7b46ec8f23ec4fa1aee5f2~mv2.jpg"
+    },
+    {
+      "id": "192d",
+      "title": "Freeform Gemstone Earrings",
+      "price": 65,
+      "img": "https://static.wixstatic.com/media/88aac0_c87f7895a516452eb5582e62fd5f0a90~mv2.jpg/v1/fill/w_563,h_563,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_c87f7895a516452eb5582e62fd5f0a90~mv2.jpg"
+    }
+  ]
+}
