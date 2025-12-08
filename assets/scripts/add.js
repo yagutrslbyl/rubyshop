@@ -35,7 +35,7 @@ form.addEventListener("submit", (e) => {
         body: JSON.stringify(newProduct)
     })
     .then(res => {
-        if (!res.ok) throw new Error("Sunucu hatası!");
+        if (!res.ok) throw new Error("error!");
         return res.json();
     })
     .then(data => {
